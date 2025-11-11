@@ -1,0 +1,5 @@
+INSERT INTO `biblioteca`.`livro` (`idlivro`, `titulo`, `idCategoria`, `anoPubli`, `isbn`, `editora`) VALUES ('1', 'A menina', '1', 2025, '9788535920221', 'Rocco');
+INSERT INTO `biblioteca`.`livro` (`idlivro`, `titulo`, `idCategoria`, `anoPubli`, `isbn`, `editora`) VALUES ('2', 'Verity', '6', 2022, '9788522031443', 'Intrínseca');
+INSERT INTO `biblioteca`.`livro` (`idlivro`, `titulo`, `idCategoria`, `anoPubli`, `isbn`, `editora`) VALUES ('3', 'A cabana', '1', 2010, '9788535914848', 'Pólen');
+INSERT INTO `biblioteca`.`livro` (`idlivro`, `titulo`, `idCategoria`, `anoPubli`, `isbn`, `editora`) VALUES ('4', 'O susto', '6', 2015, '9788520927052', 'Aleph');
+INSERT INTO `biblioteca`.`livro` (`idlivro`, `titulo`, `idCategoria`, `anoPubli`, `isbn`, `editora`) VALUES ('5', 'Abra Cadabra', '1', 2010, '9788532530782', 'Leya');
